@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps CIA 3 - Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="appName">DevOps Task Manager</h1>
+    <p class="subtitle">Running on Kubernetes</p>
+    <div class="badges">
+      <span id="envBadge" class="badge">env: not configured</span>
+      <span id="verBadge" class="badge">version: n/a</span>
+      <span id="hostBadge" class="badge">host: -</span>
+    </div>
+    <div id="clock" class="clock"></div>
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="Enter a task...">
+      <button id="addBtn">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+    <p id="counter" class="counter"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

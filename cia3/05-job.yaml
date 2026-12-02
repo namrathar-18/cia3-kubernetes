@@ -1,0 +1,13 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: backup-job
+spec:
+  backoffLimit: 2
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: backup
+        image: busybox
+        command: ["sh", "-c", "echo 'Backup started'; sleep 5; echo 'Backup completed successfully at' $(date)"]
